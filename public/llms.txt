@@ -1,0 +1,27 @@
+# AMAI
+
+> AMAI is an AI animation studio by Adsomenoise. We make animation, motion, and creative direction with AI-native tooling.
+
+The website is currently a "Coming Soon" page. The full studio site, including case studies, capabilities, and contact, is in development.
+
+## About
+
+- **Name:** AMAI
+- **Type:** AI animation studio
+- **Parent / operator:** Adsomenoise
+- **Domain:** https://amai.design
+- **Status:** Coming soon
+
+## Capabilities
+
+- AI-driven animation
+- Motion design
+- Creative direction for AI-generated and hybrid content
+
+## Contact
+
+The full site (with contact details) is forthcoming. For inquiries before launch, reference Adsomenoise.
+
+## Crawling and indexing
+
+This site welcomes indexing by both traditional search engines and large language model training/retrieval crawlers (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, OAI-SearchBot, etc.). See `/robots.txt` for the canonical allowlist.
